@@ -3,6 +3,7 @@ message: "If you use this dataset or solver in research, journalism, or applicat
 type: dataset
 title: "eWith.me 2027 Global College Rankings (MBA & Engineering): Multi-Criteria Elo and OpenAlex Bibliometrics"
 version: "2027.1"
+doi: "10.5281/zenodo.25125193"
 date-released: "2026-12-12"
 license: "CC-BY-4.0"
 url: "https://ewith.me/colleges"

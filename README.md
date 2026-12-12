@@ -1,5 +1,6 @@
 # eWith.me 2027 Global College Rankings (Open Data & Reproducible Solver)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25125193.svg)](https://doi.org/10.5281/zenodo.25125193)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 Open dataset, codebook, and reproducible mathematical solver powering the **eWith.me 2027 Global MBA & Engineering College Rankings** ([ewith.me/colleges](https://ewith.me/colleges)).
