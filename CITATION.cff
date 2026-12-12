@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset or solver in research, journalism, or applications, please cite it as below."
+type: dataset
+title: "eWith.me 2027 Global College Rankings (MBA & Engineering): Multi-Criteria Elo and OpenAlex Bibliometrics"
+version: "2027.1"
+date-released: "2026-12-12"
+license: "CC-BY-4.0"
+url: "https://ewith.me/colleges"
+repository-code: "https://github.com/Ewith-me/ewithme-college-rankings-2027"
+authors:
+  - name: "eWith.me Higher Education & Accreditation Standards Committee"
+    website: "https://ewith.me/colleges/methodology"
+keywords:
+  - university-rankings
+  - mba-rankings
+  - engineering-rankings
+  - elo-rating
+  - bradley-terry-luce
+  - openalex
+  - ror
+  - higher-education
+abstract: >-
+  Reproducible 2027 global higher education dataset covering 1,112 MBA and 952
+  Engineering programs across 94 countries with 1500-centered BTL-MLE Elo
+  ratings overall and across six criteria, intake-adjusted Value-Added career
+  lift, 90% Bayesian Dirichlet bootstrap rank intervals, Evidence Reliability
+  Index (0-100), and OpenAlex/ROR identifiers.

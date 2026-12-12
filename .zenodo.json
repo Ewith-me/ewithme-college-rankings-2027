@@ -1,0 +1,34 @@
+{
+  "title": "eWith.me 2027 Global College Rankings (MBA & Engineering): Multi-Criteria Elo and OpenAlex Bibliometrics",
+  "description": "Open dataset and reproducible mathematical solver for 2,064 accredited MBA (1,112) and Engineering (952) institutions across 94 countries. Includes 1500-centered BTL-MLE Elo scores overall and across six criteria, four stakeholder weight profiles, Value-Added outcomes, 90% Rubin-Dirichlet bootstrap rank intervals, Evidence Reliability Index (0-100), and OpenAlex/ROR identifiers (98.8% match coverage).",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "eWith.me Higher Education & Accreditation Standards Committee",
+      "affiliation": "eWith.me"
+    }
+  ],
+  "keywords": [
+    "university rankings",
+    "MBA rankings",
+    "engineering rankings",
+    "Elo rating",
+    "Bradley-Terry-Luce",
+    "OpenAlex",
+    "ROR",
+    "higher education"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ewith.me/colleges",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://ewith.me/colleges/methodology",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

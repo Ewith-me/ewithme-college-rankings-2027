@@ -1,0 +1,41 @@
+column_name,data_type,scale_or_unit,description,source
+rank,integer,1..N,Official 2027 global discipline rank sorted by unrounded master_elo descending,eWith.me v2.4 Solver
+prev_rank,integer,1..N,2026 baseline discipline rank prior to 2027 update,eWith.me 2026 Freeze
+rank_delta,integer,ranks,Year-over-year rank movement (prev_rank - rank; positive = moved up),eWith.me v2.4 Solver
+rank_band_90_low,integer,1..N,Lower bound of 90% Bayesian stratified Dirichlet bootstrap rank interval,eWith.me v2.4 Solver
+rank_band_90_high,integer,1..N,Upper bound of 90% Bayesian stratified Dirichlet bootstrap rank interval,eWith.me v2.4 Solver
+category,string,MBA | Engineering,Evaluation discipline track,eWith.me Registry
+name,string,text,Official institution or school name,eWith.me Registry
+slug,string,url-slug,Canonical URL slug on eWith.me,eWith.me Registry
+ewithme_url,string,URL,Canonical institutional dossier page on eWith.me,eWith.me Registry
+official_website,string,URL,Official university or business school homepage,Institutional Disclosure
+country,string,country,Country of primary campus,eWith.me Registry
+location,string,city/state,City and regional location,eWith.me Registry
+established,string,year,Founding year where disclosed,Institutional Disclosure
+annual_fee_usd,integer,USD/year,Standardized annual tuition estimate in USD,Audited Tuition Disclosure
+gmat_score,string,text,Standardized test score profile where applicable (primarily MBA),Institutional Disclosure
+master_elo,float,Elo (1500 mean),Primary orthogonalized consensus Elo rating (BTL + Value-Added + Copeland minus SE risk penalty),eWith.me v2.4 Solver
+btl_elo,float,Elo (1500 mean),IPW-weighted Bradley-Terry-Luce (BTL-MLE) balanced composite Elo across 6 criteria,eWith.me v2.4 Solver
+ia_outcome_elo,float,Elo (1500 mean),Intake-Adjusted Outcome (Value-Added) Elo regressing outcomes on selectivity & popularity,eWith.me v2.4 Solver
+ia_outcome_rank,integer,1..N,Global rank by Value-Added (ia_outcome_elo) within the discipline,eWith.me v2.4 Solver
+copeland_elo,float,Elo (1500 mean),Consensus Elo combining 70% IPW normal-scores and 30% empirically centered Copeland win rates,eWith.me v2.4 Solver
+se_elo,float,Elo SD,Standard error of BTL Elo propagated via IFT/external Jacobian from provenance noise,eWith.me v2.4 Solver
+eri,integer,0..100,"Evidence Reliability Index measuring completeness of verified OpenAlex, ROR, tuition, and accreditation disclosures",eWith.me v2.4 Solver
+overall_display_index,float,5.0..10.0,"Monotonic normal-CDF display mapping of master_elo onto [5.0, 10.0]",eWith.me v2.4 Solver
+academics_elo,float,Elo (1500 mean),Per-criterion BTL-MLE Elo for Academic Rigor,eWith.me v2.4 Solver
+placements_elo,float,Elo (1500 mean),Per-criterion BTL-MLE Elo for Career Placements & Outcomes,eWith.me v2.4 Solver
+research_elo,float,Elo (1500 mean),Per-criterion BTL-MLE Elo for Research Output & Citation Impact (blended with winsorized OpenAlex),eWith.me + OpenAlex
+faculty_quality_elo,float,Elo (1500 mean),Per-criterion BTL-MLE Elo for Faculty Strength,eWith.me v2.4 Solver
+admission_competitiveness_elo,float,Elo (1500 mean),Per-criterion BTL-MLE Elo for Admissions Selectivity,eWith.me v2.4 Solver
+popularity_elo,float,Elo (1500 mean),Per-criterion BTL-MLE Elo for Global Demand & Recognition,eWith.me v2.4 Solver
+profile_balanced_elo,float,Elo (1500 mean),Stakeholder Elo profile: Balanced baseline weights,eWith.me v2.4 Solver
+profile_career_roi_elo,float,Elo (1500 mean),Stakeholder Elo profile: Career & ROI focused weights (45% placements),eWith.me v2.4 Solver
+profile_research_first_elo,float,Elo (1500 mean),"Stakeholder Elo profile: Research-First weights (40% research, 20% faculty)",eWith.me v2.4 Solver
+profile_pure_outcome_elo,float,Elo (1500 mean),Stakeholder Elo profile: Pure Outcome weights (0% selectivity/popularity),eWith.me v2.4 Solver
+openalex_id,string,URL,OpenAlex canonical institution URI,OpenAlex
+ror_id,string,URL,Research Organization Registry (ROR) canonical identifier URI,ROR / OpenAlex
+openalex_works_5yr,integer,count,Published scholarly works count over trailing 5 years (2022-2026 snapshot),OpenAlex
+openalex_mean_citedness_2yr,float,citations/work,2-year mean citedness reported by OpenAlex,OpenAlex
+openalex_h_index,integer,h-index,Institution-level h-index reported by OpenAlex,OpenAlex
+openalex_oa_share_5yr,float,0..1 share,Open-access publication share over trailing 5 years,OpenAlex
+openalex_snapshot_date,string,YYYY-MM-DD,Date of OpenAlex empirical bibliometric snapshot,OpenAlex

@@ -1,0 +1,49 @@
+{
+  "name": "ewithme-college-rankings-2027",
+  "title": "eWith.me 2027 Global College Rankings (MBA & Engineering)",
+  "description": "2,064 accredited MBA and Engineering colleges ranked via 1500-centered BTL-MLE Elo overall and across 6 criteria, with Value-Added outcomes, 90% bootstrap rank bands, ERI, and OpenAlex/ROR IDs.",
+  "version": "2027.1",
+  "homepage": "https://ewith.me/colleges",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "keywords": [
+    "university-rankings",
+    "mba",
+    "engineering",
+    "elo",
+    "openalex",
+    "ror",
+    "higher-education"
+  ],
+  "resources": [
+    {
+      "name": "mba_rankings_2027",
+      "path": "data/ewithme_mba_rankings_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "1,112 accredited global MBA programs (2027 edition)"
+    },
+    {
+      "name": "engineering_rankings_2027",
+      "path": "data/ewithme_engineering_rankings_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "952 accredited global Engineering institutions (2027 edition)"
+    },
+    {
+      "name": "codebook",
+      "path": "data/ewithme_rankings_2027_codebook.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "description": "40-column variable data dictionary"
+    }
+  ]
+}
